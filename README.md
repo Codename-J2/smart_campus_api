@@ -136,7 +136,7 @@ This design is consistent with the coursework requirement to avoid databases and
 ### 6.1 Clone the repository
 
 ```bash
-git clone https://github.com/Janindu-Ekanayake/smart_campus_api.git
+git clone https://github.com/Codename-J2/smart_campus_api.git
 cd smart_campus_api
 ```
 
